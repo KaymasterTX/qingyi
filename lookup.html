@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>轻译 · 翻译结果</title>
+  <link rel="stylesheet" href="popup.css">
+  <script src="shared.js" defer></script>
+  <script src="audio-output.js" defer></script>
+  <script src="card.js" defer></script>
+  <script src="lookup.js" defer></script>
+</head>
+<body class="lookup-page">
+  <main class="lookup-main">
+    <header class="lookup-header"><span class="brand-icon" aria-hidden="true">译</span><div><h1>轻译</h1><p>翻译、释义与发音</p></div><button type="button" class="window-close" id="close-window" aria-label="关闭窗口">×</button></header>
+    <form id="lookup-form" class="quick-lookup"><label class="sr-only" for="lookup-text">输入要翻译的内容</label><input id="lookup-text" type="text" maxlength="2000" placeholder="输入单词或句子…" autocomplete="off" required><button type="submit">翻译</button></form>
+    <p id="notice" class="notice" role="status"></p>
+    <div id="result" class="lookup-result"></div>
+    <p class="lookup-footnote">Chrome 内置 PDF 中可选中文字后右键翻译。想使用划词小按钮，请用<a href="reader.html" target="_blank" rel="noopener">轻译 PDF 阅读器</a>打开本地文件。</p>
+  </main>
+</body>
+</html>
